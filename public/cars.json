@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "available": 1,
+    "brand": "Toyota",
+    "car_type": "SUV",
+    "imageUrl": "https://media.istockphoto.com/id/1007947546/photo/private-toyota-fortuner-suv-car.jpg?s=612x612&w=0&k=20&c=KykkgIFRShN72i1CCrv3z09bzgLm2pjau4Wk4xghbuY=",
+    "location": "Pune",
+    "model": "Fortuner",
+    "registration_number": "MH12AB1234",
+    "rent_per_day": 3500,
+    "year": 2021
+  },
+  {
+    "id": 2,
+    "available": 1,
+    "brand": "Honda",
+    "car_type": "Sedan",
+    "imageUrl": "https://media.istockphoto.com/id/1875175227/photo/a-portrait-of-a-white-honda-accord-hybrid-cruising-near-hermann-park-in-houston.jpg?s=612x612&w=0&k=20&c=dxJZA5PcVHklA_AxRAdAAO0g5S4CiDuaqGDuq3ZykEg=",
+    "location": "Mumbai",
+    "model": "City",
+    "registration_number": "MH14CD5678",
+    "rent_per_day": 2200,
+    "year": 2020
+  },
+  {
+    "id": 3,
+    "available": 1,
+    "brand": "Hyundai",
+    "car_type": "Hatchback",
+    "imageUrl": "https://imgd.aeplcdn.com/642x336/n/cw/ec/150603/i20-exterior-right-front-three-quarter-7.jpeg?isig=0&q=80",
+    "location": "Bangalore",
+    "model": "i20",
+    "registration_number": "KA05EF4321",
+    "rent_per_day": 1500,
+    "year": 2019
+  },
+  {
+    "id": 4,
+    "available": 1,
+    "brand": "Mahindra",
+    "car_type": "SUV",
+    "imageUrl": "https://i.pinimg.com/736x/1f/42/8e/1f428ed25b47ee592594642f90984df0.jpg",
+    "location": "Delhi",
+    "model": "Thar",
+    "registration_number": "DL01GH8765",
+    "rent_per_day": 3000,
+    "year": 2022
+  },
+  {
+    "id": 5,
+    "available": 1,
+    "brand": "Maruti",
+    "car_type": "Hatchback",
+    "imageUrl": "https://imgd.aeplcdn.com/642x336/n/cw/ec/159099/swift-exterior-right-front-three-quarter-31.jpeg?isig=0&q=80",
+    "location": "Chennai",
+    "model": "Swift",
+    "registration_number": "TN09IJ2468",
+    "rent_per_day": 1200,
+    "year": 2018
+  }
+]
